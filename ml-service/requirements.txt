@@ -1,0 +1,9 @@
+flask
+flask-cors
+Pillow
+numpy
+opencv-python-headless
+mediapipe
+python-dotenv
+xgboost
+scikit-learn
